@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.game.reschange.app-mergeDebugResources-58:/values-ko/values-ko.xml",
+            "outputFile": "com.system.reschange.app-mergeDebugResources-58:/values-ko/values-ko.xml",
             "map": [
                 {
                     "source": "C:\\Users\\nakan\\.gradle\\caches\\8.11.1\\transforms\\05489eee5278ec03db019389b87dcedd\\transformed\\material-1.12.0\\res\\values-ko\\values-ko.xml",

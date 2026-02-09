@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.game.reschange"
+    namespace = "com.system.reschange"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.game.reschange"
+        applicationId = "com.system.reschange"
         minSdk = 31
         targetSdk = 35
         versionCode = 6

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.game.reschange.app-mergeDebugResources-58:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.system.reschange.app-mergeDebugResources-58:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\nakan\\.gradle\\caches\\8.11.1\\transforms\\5a3c56bba5b8a99b080a895ddede4705\\transformed\\ui-release\\res\\values-en-rXC\\values-en-rXC.xml",

@@ -49,7 +49,7 @@
     <color name="text_secondary_dark">#94A3B8</color>
     <color name="text_secondary_light">#64748B</color>
     <color name="white">#FFFFFFFF</color>
-    <string name="app_name">GameResChange</string>
+    <string name="app_name">systemreschange</string>
     <string name="btn_apply">適用</string>
     <string name="btn_cancel">キャンセル</string>
     <string name="btn_reset">リセット</string>

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.game.reschange.app-mergeDebugResources-58:/values-fa/values-fa.xml",
+            "outputFile": "com.system.reschange.app-mergeDebugResources-58:/values-fa/values-fa.xml",
             "map": [
                 {
                     "source": "C:\\Users\\nakan\\.gradle\\caches\\8.11.1\\transforms\\9cfc046d0c491ea174c5ae0569f8fd36\\transformed\\material3-release\\res\\values-fa\\values-fa.xml",

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:2:1-50:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\05489eee5278ec03db019389b87dcedd\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\ed7098981dd52c8e72cfec208c38ba20\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\80f03b10513289189b59dd90e318df74\transformed\constraintlayout-2.0.1\AndroidManifest.xml:2:1-11:12
@@ -77,18 +77,18 @@ MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\User
 MERGED from [androidx.print:print:1.0.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\feb8ff4be96b38218d7e6d424593e0b7\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\3a4fb26ad8e8165d614a8846758538c1\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
 	package
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 	xmlns:tools
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:3:5-51
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:3:5-51
 	android:versionCode
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:2:11-69
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:2:11-69
 application
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:5:5-40:19
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:5:5-40:19
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:5:5-40:19
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:5:5-40:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\05489eee5278ec03db019389b87dcedd\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\05489eee5278ec03db019389b87dcedd\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\80f03b10513289189b59dd90e318df74\transformed\constraintlayout-2.0.1\AndroidManifest.xml:9:5-20
@@ -110,83 +110,83 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\na
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\a19048595d7cf5d0db1b889821c77b91\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\a19048595d7cf5d0db1b889821c77b91\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:12:9-35
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:12:9-35
 	android:label
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:10:9-38
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:10:9-40
 	android:fullBackupContent
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:8:9-54
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:8:9-54
 	android:roundIcon
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:11:9-54
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:11:9-54
 	tools:targetApi
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:14:9-29
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:14:9-29
 	android:icon
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:9:9-43
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:9:9-43
 	android:allowBackup
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:6:9-35
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:6:9-35
 	android:theme
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:13:9-49
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:13:9-49
 	android:dataExtractionRules
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:7:9-65
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:7:9-65
 meta-data#xposedmodule
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:16:9-18:36
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:16:9-18:36
 	android:value
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:18:13-33
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:18:13-33
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:17:13-40
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:17:13-40
 meta-data#xposeddescription
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:19:9-21:104
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:19:9-21:104
 	android:value
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:21:13-101
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:21:13-101
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:20:13-45
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:20:13-45
 meta-data#xposedscope
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:22:9-24:54
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:22:9-24:54
 	android:resource
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:24:13-51
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:24:13-51
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:23:13-39
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:23:13-39
 meta-data#xposedminversion
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:25:9-27:34
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:25:9-27:34
 	android:value
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:27:13-31
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:27:13-31
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:26:13-44
-activity#com.game.reschange.MainActivity
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:29:9-39:20
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:26:13-44
+activity#com.system.reschange.MainActivity
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:29:9-39:20
 	android:label
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:32:13-45
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:32:13-45
 	android:exported
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:31:13-36
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:31:13-36
 	android:theme
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:33:13-53
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:33:13-53
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:30:13-41
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:30:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:34:13-38:29
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:34:13-38:29
 action#android.intent.action.MAIN
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:35:17-69
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:35:17-69
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:35:25-66
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:35:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:37:17-77
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:37:17-77
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:37:27-74
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:37:27-74
 queries
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:42:5-47:15
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:42:5-47:15
 intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:43:9-46:18
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:43:9-46:18
 uses-permission#android.permission.QUERY_ALL_PACKAGES
-ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:49:5-77
+ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:49:5-77
 	android:name
-		ADDED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml:49:22-74
+		ADDED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml:49:22-74
 uses-sdk
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
-INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
+INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\05489eee5278ec03db019389b87dcedd\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\05489eee5278ec03db019389b87dcedd\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\ed7098981dd52c8e72cfec208c38ba20\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
@@ -332,9 +332,9 @@ MERGED from [androidx.print:print:1.0.0] C:\Users\nakan\.gradle\caches\8.11.1\tr
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\3a4fb26ad8e8165d614a8846758538c1\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\3a4fb26ad8e8165d614a8846758538c1\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from D:\Projects\ImesProjects\com.game.reschange\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Projects\ImesProjects\com.system.reschange\app\src\main\AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.7.0] C:\Users\nakan\.gradle\caches\8.11.1\transforms\0cb2f959b6a2d1016b3d10066a1e100c\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
 	android:exported
@@ -375,7 +375,7 @@ ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\tran
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
-permission#com.game.reschange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#com.system.reschange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
@@ -385,7 +385,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
-uses-permission#com.game.reschange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#com.system.reschange.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.1] C:\Users\nakan\.gradle\caches\8.11.1\transforms\471e809463c7af0d0b893c1e3f18eac0\transformed\core-1.13.1\AndroidManifest.xml:26:22-94

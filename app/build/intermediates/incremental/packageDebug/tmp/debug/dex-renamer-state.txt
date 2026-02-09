@@ -1,14 +1,14 @@
-#Mon Feb 09 19:05:08 JST 2026
+#Mon Feb 09 19:15:44 JST 2026
 path.4=classes2.dex
-path.3=5/classes.dex
-path.2=13/classes.dex
+path.3=9/classes.dex
+path.2=6/classes.dex
 path.1=0/classes.dex
 path.0=classes.dex
-base.4=D\:\\Projects\\ImesProjects\\com.game.reschange\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
-base.3=D\:\\Projects\\ImesProjects\\com.game.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
-base.2=D\:\\Projects\\ImesProjects\\com.game.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
-base.1=D\:\\Projects\\ImesProjects\\com.game.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.0=D\:\\Projects\\ImesProjects\\com.game.reschange\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.4=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+base.3=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\9\\classes.dex
+base.2=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\6\\classes.dex
+base.1=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.0=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 renamed.3=classes4.dex
 renamed.2=classes3.dex
 renamed.1=classes2.dex

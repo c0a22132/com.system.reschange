@@ -4,7 +4,7 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "com.game.reschange",
+  "applicationId": "com.system.reschange",
   "variantName": "debug",
   "elements": [
     {

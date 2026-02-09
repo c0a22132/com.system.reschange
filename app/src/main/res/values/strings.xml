@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">GameResChange</string>
+    <string name="app_name">systemreschange</string>
     
     <!-- Main Activity -->
     <string name="show_only_modified">設定済みのみ表示</string>
