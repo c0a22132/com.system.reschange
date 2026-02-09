@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.10.0" type="incidents">
+
+    <incident
+        id="Instantiatable"
+        severity="fatal"
+        message="`ShellService` must extend android.app.Service">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="42"
+            column="27"
+            startOffset="1560"
+            endLine="42"
+            endColumn="40"
+            endOffset="1573"/>
+    </incident>
+
+    <incident
+        id="ManifestOrder"
+        severity="warning"
+        message="`&lt;uses-permission>` tag appears after `&lt;application>` tag">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="63"
+            column="6"
+            startOffset="2266"
+            endLine="63"
+            endColumn="21"
+            endOffset="2281"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.10.0 is available: 9.0.0. (There is also a newer version of 8.10.𝑥 available, if upgrading to 9.0.0 is difficult: 8.10.1)">
+        <fix-alternatives>
+            <fix-replace
+                description="Change to 9.0.0"
+                family="Update versions"
+                oldString="8.10.0"
+                replacement="9.0.0"
+                priority="0"/>
+            <fix-replace
+                description="Change to 8.10.1"
+                family="Update versions"
+                robot="true"
+                independent="true"
+                oldString="8.10.0"
+                replacement="8.10.1"
+                priority="0"/>
+        </fix-alternatives>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="18"
+            endLine="2"
+            endColumn="15"
+            endOffset="26"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="69"
+            column="20"
+            startOffset="1978"
+            endLine="69"
+            endColumn="65"
+            endOffset="2023"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.coordinatorlayout:coordinatorlayout than 1.2.0 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="70"
+            column="20"
+            startOffset="2044"
+            endLine="70"
+            endColumn="72"
+            endOffset="2096"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.10.1 is available: 1.17.0">
+        <fix-replace
+            description="Change to 1.17.0"
+            family="Update versions"
+            oldString="1.10.1"
+            replacement="1.17.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="4"
+            column="11"
+            startOffset="57"
+            endLine="4"
+            endColumn="19"
+            endOffset="65"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.1.5"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="6"
+            column="16"
+            startOffset="100"
+            endLine="6"
+            endColumn="23"
+            endOffset="107"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.5.1"
+            replacement="3.7.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="7"
+            column="16"
+            startOffset="124"
+            endLine="7"
+            endColumn="23"
+            endOffset="131"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.6.1 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.10.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="8"
+            column="23"
+            startOffset="155"
+            endLine="8"
+            endColumn="30"
+            endOffset="162"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.8.0 is available: 1.12.3">
+        <fix-replace
+            description="Change to 1.12.3"
+            family="Update versions"
+            oldString="1.8.0"
+            replacement="1.12.3"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="9"
+            column="19"
+            startOffset="182"
+            endLine="9"
+            endColumn="26"
+            endOffset="189"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.01.01">
+        <fix-replace
+            description="Change to 2026.01.01"
+            family="Update versions"
+            oldString="2024.09.00"
+            replacement="2026.01.01"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="10"
+            column="14"
+            startOffset="204"
+            endLine="10"
+            endColumn="26"
+            endOffset="216"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.7.1">
+        <fix-replace
+            description="Change to 1.7.1"
+            family="Update versions"
+            oldString="1.7.0"
+            replacement="1.7.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="12"
+            column="13"
+            startOffset="254"
+            endLine="12"
+            endColumn="20"
+            endOffset="261"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/AppListAdapter.kt"
+            line="32"
+            column="9"
+            startOffset="1185"
+            endLine="32"
+            endColumn="31"
+            endOffset="1207"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/MainActivity.kt"
+            line="169"
+            column="9"
+            startOffset="6060"
+            endLine="169"
+            endColumn="39"
+            endOffset="6090"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; `SDK_INT` is always >= 31">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/ui/theme/Theme.kt"
+            line="43"
+            column="25"
+            startOffset="1269"
+            endLine="43"
+            endColumn="71"
+            endOffset="1315"/>
+    </incident>
+
+    <incident
+        id="VectorPath"
+        severity="warning"
+        message="Very long vector path (904 characters), which is bad for performance. Considering reducing precision, removing minor details or rasterizing vector.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/ic_gear.xml"
+            line="8"
+            column="27"
+            startOffset="261"
+            endLine="8"
+            endColumn="931"
+            endOffset="1165"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?android:colorBackground` with a theme that also paints a background (inferred theme is `@style/Theme_YourAppName`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="9"
+            column="5"
+            startOffset="375"
+            endLine="9"
+            endColumn="50"
+            endOffset="420"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for api"
+            robot="true">
+            <fix-replace
+                description="Replace with api = &quot;82&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="api = &quot;82&quot;&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="28"
+                    endOffset="28"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with api = { module = &quot;de.robv.android.xposed:api&quot;, version.ref = &quot;api&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="api = { module = &quot;de.robv.android.xposed:api&quot;, version.ref = &quot;api&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="371"
+                    endOffset="371"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.api"
+                robot="true"
+                replacement="libs.api"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="1882"
+                    endOffset="1913"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="67"
+            column="17"
+            startOffset="1882"
+            endLine="67"
+            endColumn="48"
+            endOffset="1913"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for material"
+            robot="true">
+            <fix-replace
+                description="Replace with material = &quot;1.12.0&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="material = &quot;1.12.0&quot;&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="218"
+                    endOffset="218"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with material = { module = &quot;com.google.android.material:material&quot;, version.ref = &quot;material&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="material = { module = &quot;com.google.android.material:material&quot;, version.ref = &quot;material&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="1803"
+                    endOffset="1803"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.material"
+                robot="true"
+                replacement="libs.material"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="1978"
+                    endOffset="2023"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="69"
+            column="20"
+            startOffset="1978"
+            endLine="69"
+            endColumn="65"
+            endOffset="2023"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for androidx-coordinatorlayout"
+            robot="true">
+            <fix-replace
+                description="Replace with coordinatorlayout = &quot;1.2.0&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="coordinatorlayout = &quot;1.2.0&quot;&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="28"
+                    endOffset="28"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with androidx-coordinatorlayout = { module = &quot;androidx.coordinatorlayout:coordinatorlayout&quot;, version.ref = &quot;coordinatorlayout&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="androidx-coordinatorlayout = { module = &quot;androidx.coordinatorlayout:coordinatorlayout&quot;, version.ref = &quot;coordinatorlayout&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="278"
+                    endOffset="278"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.androidx.coordinatorlayout"
+                robot="true"
+                replacement="libs.androidx.coordinatorlayout"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="2044"
+                    endOffset="2096"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="70"
+            column="20"
+            startOffset="2044"
+            endLine="70"
+            endColumn="72"
+            endOffset="2096"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for shizuku-api"
+            robot="true">
+            <fix-replace
+                description="Replace with apiVersion = &quot;13.1.5&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="apiVersion = &quot;13.1.5&quot;&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="28"
+                    endOffset="28"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with shizuku-api = { module = &quot;dev.rikka.shizuku:api&quot;, version.ref = &quot;apiVersion&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="shizuku-api = { module = &quot;dev.rikka.shizuku:api&quot;, version.ref = &quot;apiVersion&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="1803"
+                    endOffset="1803"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.shizuku.api"
+                robot="true"
+                replacement="libs.shizuku.api"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="2117"
+                    endOffset="2147"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="71"
+            column="20"
+            startOffset="2117"
+            endLine="71"
+            endColumn="50"
+            endOffset="2147"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for provider"
+            robot="true">
+            <fix-replace
+                description="Replace with provider = &quot;13.1.5&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="provider = &quot;13.1.5&quot;&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="218"
+                    endOffset="218"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with provider = { module = &quot;dev.rikka.shizuku:provider&quot;, version.ref = &quot;provider&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="provider = { module = &quot;dev.rikka.shizuku:provider&quot;, version.ref = &quot;provider&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="../gradle/libs.versions.toml"
+                    startOffset="1803"
+                    endOffset="1803"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.provider"
+                robot="true"
+                replacement="libs.provider"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="2168"
+                    endOffset="2203"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="72"
+            column="20"
+            startOffset="2168"
+            endLine="72"
+            endColumn="55"
+            endOffset="2203"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/MainActivity.kt"
+            line="262"
+            column="20"
+            startOffset="9454"
+            endLine="262"
+            endColumn="52"
+            endOffset="9486"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/MainActivity.kt"
+            line="271"
+            column="20"
+            startOffset="9757"
+            endLine="271"
+            endColumn="51"
+            endOffset="9788"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/system/reschange/MainActivity.kt"
+            line="308"
+            column="42"
+            startOffset="11417"
+            endLine="308"
+            endColumn="56"
+            endOffset="11431"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Search&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/menu_main.xml"
+            line="7"
+            column="9"
+            startOffset="226"
+            endLine="7"
+            endColumn="31"
+            endOffset="248"/>
+    </incident>
+
+</incidents>

@@ -1,11 +1,15 @@
 package com.system.reschange
 
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.ServiceConnection
 import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.os.Bundle
+import android.os.IBinder
 import android.view.Gravity
 import android.view.Menu
 import android.view.MenuItem
@@ -23,10 +27,13 @@ import com.google.android.material.switchmaterial.SwitchMaterial
 import com.google.android.material.chip.Chip
 import com.google.android.material.chip.ChipGroup
 import java.io.DataOutputStream
+import java.util.ArrayDeque
 import java.util.Locale
 import androidx.core.content.edit
 import androidx.appcompat.widget.SearchView
 import androidx.core.view.WindowCompat
+import rikka.shizuku.Shizuku
+import rikka.shizuku.Shizuku.UserServiceArgs
 
 class MainActivity : AppCompatActivity() {
 
@@ -44,6 +51,53 @@ class MainActivity : AppCompatActivity() {
     // Game Mode Interventions allowed scale values
     private val allowedScales = listOf(0.3f, 0.4f, 0.5f, 0.6f, 0.7f, 0.8f, 0.9f, 1.0f)
 
+    private val pendingCommands: ArrayDeque<String> = ArrayDeque()
+    private var shizukuService: IShellService? = null
+    private var shizukuBound = false
+    private val shizukuServiceArgs by lazy {
+        val isDebuggable = (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        UserServiceArgs(ComponentName(this, ShellService::class.java))
+            .daemon(false)
+            .processNameSuffix("shizuku")
+            .debuggable(isDebuggable)
+            .version(1)
+    }
+
+    private val shizukuPermissionResultListener = Shizuku.OnRequestPermissionResultListener { requestCode, grantResult ->
+        if (requestCode != SHIZUKU_PERMISSION_REQUEST_CODE) return@OnRequestPermissionResultListener
+
+        if (grantResult == PackageManager.PERMISSION_GRANTED) {
+            bindShizukuService()
+        } else {
+            pendingCommands.clear()
+            Toast.makeText(this@MainActivity, getString(R.string.toast_shizuku_permission_denied), Toast.LENGTH_LONG).show()
+        }
+    }
+
+    private val shizukuBinderReceivedListener = Shizuku.OnBinderReceivedListener {
+        if (Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED) {
+            bindShizukuService()
+        }
+    }
+
+    private val shizukuBinderDeadListener = Shizuku.OnBinderDeadListener {
+        shizukuService = null
+        shizukuBound = false
+    }
+
+    private val shizukuServiceConnection = object : ServiceConnection {
+        override fun onServiceConnected(name: ComponentName, service: IBinder) {
+            shizukuService = IShellService.Stub.asInterface(service)
+            shizukuBound = true
+            flushPendingCommands()
+        }
+
+        override fun onServiceDisconnected(name: ComponentName) {
+            shizukuService = null
+            shizukuBound = false
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -51,6 +105,8 @@ class MainActivity : AppCompatActivity() {
 
         setContentView(R.layout.activity_main)
         setSupportActionBar(findViewById(R.id.myToolbar))
+
+        setupShizuku()
 
         recyclerView = findViewById(R.id.appList)
         toggleModified = findViewById(R.id.toggleModified)
@@ -82,13 +138,25 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    override fun onDestroy() {
+        if (shizukuBound) {
+            Shizuku.unbindUserService(shizukuServiceArgs, shizukuServiceConnection, true)
+        }
+
+        Shizuku.removeRequestPermissionResultListener(shizukuPermissionResultListener)
+        Shizuku.removeBinderReceivedListener(shizukuBinderReceivedListener)
+        Shizuku.removeBinderDeadListener(shizukuBinderDeadListener)
+
+        super.onDestroy()
+    }
+
     private fun performResetAll() {
         val packages = ScalePrefs.getAllPackages(this)
 
         for (packageName in packages) {
             val command = "cmd game downscale disable $packageName || cmd game set --downscale disable $packageName"
-            runAsRoot(command)
-            runAsRoot("am force-stop $packageName")
+            runCommand(command)
+            runCommand("am force-stop $packageName")
         }
 
         // Clear saved preferences
@@ -294,8 +362,8 @@ class MainActivity : AppCompatActivity() {
         allApps = getUserInstalledApps()
         filterAppList()
         
-        runAsRoot(command)
-        runAsRoot("am force-stop $packageName")
+        runCommand(command)
+        runCommand("am force-stop $packageName")
         
         Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
         
@@ -303,17 +371,74 @@ class MainActivity : AppCompatActivity() {
         Toast.makeText(this, getString(R.string.toast_app_stopped, appName), Toast.LENGTH_SHORT).show()
     }
 
-    private fun runAsRoot(command: String) {
-        try {
+    private fun setupShizuku() {
+        Shizuku.addRequestPermissionResultListener(shizukuPermissionResultListener)
+        Shizuku.addBinderReceivedListener(shizukuBinderReceivedListener)
+        Shizuku.addBinderDeadListener(shizukuBinderDeadListener)
+
+        if (Shizuku.pingBinder() && Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED) {
+            bindShizukuService()
+        }
+    }
+
+    private fun bindShizukuService() {
+        if (!Shizuku.pingBinder() || shizukuBound) return
+
+        Shizuku.bindUserService(shizukuServiceArgs, shizukuServiceConnection)
+    }
+
+    private fun flushPendingCommands() {
+        val service = shizukuService ?: return
+        while (pendingCommands.isNotEmpty()) {
+            service.exec(pendingCommands.removeFirst())
+        }
+    }
+
+    private fun runCommand(command: String) {
+        if (runAsRoot(command)) return
+        if (runViaShizuku(command)) return
+
+        Toast.makeText(this, getString(R.string.toast_exec_failed), Toast.LENGTH_LONG).show()
+    }
+
+    private fun runAsRoot(command: String): Boolean {
+        return try {
             val process = Runtime.getRuntime().exec("su")
             val os = DataOutputStream(process.outputStream)
             os.writeBytes("$command\n")
             os.writeBytes("exit\n")
             os.flush()
             os.close()
-            process.waitFor()
+            val exitCode = process.waitFor()
+            exitCode == 0
         } catch (e: Exception) {
-            Toast.makeText(this, getString(R.string.toast_root_failed, e.message), Toast.LENGTH_LONG).show()
+            false
         }
+    }
+
+    private fun runViaShizuku(command: String): Boolean {
+        if (!Shizuku.pingBinder()) {
+            return false
+        }
+
+        if (Shizuku.checkSelfPermission() != PackageManager.PERMISSION_GRANTED) {
+            pendingCommands.add(command)
+            Shizuku.requestPermission(SHIZUKU_PERMISSION_REQUEST_CODE)
+            Toast.makeText(this, getString(R.string.toast_shizuku_permission_required), Toast.LENGTH_SHORT).show()
+            return true
+        }
+
+        if (shizukuService == null) {
+            pendingCommands.add(command)
+            bindShizukuService()
+            return true
+        }
+
+        shizukuService?.exec(command)
+        return true
+    }
+
+    companion object {
+        private const val SHIZUKU_PERMISSION_REQUEST_CODE = 1001
     }
 }

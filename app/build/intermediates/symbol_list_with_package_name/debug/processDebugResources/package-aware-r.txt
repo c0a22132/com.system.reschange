@@ -4000,10 +4000,13 @@ string tab
 string template_percent
 string toast_all_reset
 string toast_app_stopped
+string toast_exec_failed
 string toast_executing
 string toast_reset_to_default
 string toast_resolution_changed
 string toast_root_failed
+string toast_shizuku_permission_denied
+string toast_shizuku_permission_required
 string tooltip_description
 string tooltip_label
 style AlertDialog_AppCompat

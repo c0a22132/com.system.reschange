@@ -1,0 +1,27 @@
+<lint-module
+    format="1"
+    dir="D:\Projects\ImesProjects\com.system.reschange\app"
+    name=":app"
+    type="APP"
+    maven="systemreschange:app:unspecified"
+    agpVersion="8.10.0"
+    buildFolder="build"
+    bootClassPath="C:\Users\nakan\AppData\Local\Android\Sdk\platforms\android-35\android.jar;C:\Users\nakan\AppData\Local\Android\Sdk\build-tools\35.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-35">
+  <lintOptions
+      disable="MissingTranslation,UnusedResources"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true">
+    <severities>
+      <severity
+        id="MissingTranslation"
+        severity="IGNORE" />
+      <severity
+        id="UnusedResources"
+        severity="IGNORE" />
+    </severities>
+  </lintOptions>
+  <variant name="debug"/>
+</lint-module>

@@ -70,10 +70,13 @@
     <string name="show_only_modified">設定済みのみ表示</string>
     <string name="toast_all_reset">すべての解像度設定をリセットしました</string>
     <string name="toast_app_stopped">%s を強制停止しました。手動で再起動してください。</string>
+    <string name="toast_exec_failed">Root/ Shizukuのどちらも利用できません。</string>
     <string name="toast_executing">実行中: %s</string>
     <string name="toast_reset_to_default">解像度をデフォルト (100%%) に戻しました</string>
     <string name="toast_resolution_changed">解像度を %d%% に変更しました</string>
     <string name="toast_root_failed">Root権限の取得に失敗しました: %s</string>
+    <string name="toast_shizuku_permission_denied">Shizukuの権限が拒否されました。</string>
+    <string name="toast_shizuku_permission_required">Shizukuの権限が必要です。許可してください。</string>
     <style name="MaterialAlertDialog.Title" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
         <item name="android:textSize">20sp</item>
         <item name="android:textStyle">bold</item>

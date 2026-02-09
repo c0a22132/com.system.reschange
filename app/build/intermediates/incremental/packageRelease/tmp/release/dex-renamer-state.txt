@@ -1,0 +1,4 @@
+#Mon Feb 09 19:44:58 JST 2026
+base.0=D\:\\Projects\\ImesProjects\\com.system.reschange\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
