@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="module_scope">
+        <item>android</item>
+    </string-array>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="background_dark">#0F172A</color>
+    <color name="background_light">#F8FAFC</color>
+    <color name="badge_modified">#22C55E</color>
+    <color name="badge_modified_bg">#DCFCE7</color>
+    <color name="badge_modified_bg_dark">#166534</color>
+    <color name="black">#FF000000</color>
+    <color name="blue_500">#1E88E5</color>
+    <color name="button_danger">#EF4444</color>
+    <color name="button_dark_blue">#0D47A1</color>
+    <color name="button_primary">#6366F1</color>
+    <color name="button_primary_pressed">#4F46E5</color>
+    <color name="button_secondary">#334155</color>
+    <color name="card_background_dark">#1E293B</color>
+    <color name="card_background_light">#FFFFFF</color>
+    <color name="card_stroke_dark">#334155</color>
+    <color name="card_stroke_light">#E2E8F0</color>
+    <color name="gradient_end">#8B5CF6</color>
+    <color name="gradient_start">#6366F1</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4338CA</color>
+    <color name="primary_variant">#4F46E5</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="reset_button_text">#000000</color>
+    <color name="secondary">#14B8A6</color>
+    <color name="secondary_variant">#0D9488</color>
+    <color name="slider_active">#6366F1</color>
+    <color name="slider_inactive">#CBD5E1</color>
+    <color name="slider_inactive_dark">#475569</color>
+    <color name="surface_dark">#1E293B</color>
+    <color name="surface_elevated_dark">#334155</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary_dark">#F1F5F9</color>
+    <color name="text_primary_light">#1E293B</color>
+    <color name="text_secondary_dark">#94A3B8</color>
+    <color name="text_secondary_light">#64748B</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">GameResChange</string>
+    <string name="btn_apply">適用</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_reset">リセット</string>
+    <string name="current_scale">現在: %d%%</string>
+    <string name="dialog_title">解像度スケール設定</string>
+    <string name="modified_indicator">設定済み</string>
+    <string name="reset_all">全てリセット</string>
+    <string name="scale_100">100%% (デフォルト)</string>
+    <string name="scale_30">30%%</string>
+    <string name="scale_40">40%%</string>
+    <string name="scale_50">50%%</string>
+    <string name="scale_60">60%%</string>
+    <string name="scale_70">70%%</string>
+    <string name="scale_80">80%%</string>
+    <string name="scale_90">90%%</string>
+    <string name="scale_label">スケール: %d%%</string>
+    <string name="search_hint">アプリを検索…</string>
+    <string name="show_only_modified">設定済みのみ表示</string>
+    <string name="toast_all_reset">すべての解像度設定をリセットしました</string>
+    <string name="toast_app_stopped">%s を強制停止しました。手動で再起動してください。</string>
+    <string name="toast_executing">実行中: %s</string>
+    <string name="toast_reset_to_default">解像度をデフォルト (100%%) に戻しました</string>
+    <string name="toast_resolution_changed">解像度を %d%% に変更しました</string>
+    <string name="toast_root_failed">Root権限の取得に失敗しました: %s</string>
+    <style name="MaterialAlertDialog.Title" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+    </style>
+    <style name="MyRoundedDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.MyRoundedCorner</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/MaterialAlertDialog.Title</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.App.Button.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.App.Button.Dialog.Outlined</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.App.Button.Dialog.Text</item>
+    </style>
+    <style name="ShapeAppearance.MyRoundedCorner" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+    <style name="ShapeAppearance.Slider.Label" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="Theme.YourAppName" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+        
+        
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        
+        
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+        
+        
+        <item name="sliderStyle">@style/Widget.App.Slider</item>
+    </style>
+    <style name="ToolbarTitleStyle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+    <style name="Widget.App.Button.Dialog" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+    <style name="Widget.App.Button.Dialog.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+    <style name="Widget.App.Button.Dialog.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/accent_red</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+    <style name="Widget.App.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/card_stroke_light</item>
+    </style>
+    <style name="Widget.App.Chip.Choice" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipCornerRadius">12dp</item>
+        <item name="chipBackgroundColor">@color/surface_light</item>
+        <item name="chipStrokeColor">@color/primary</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="checkedIconEnabled">false</item>
+    </style>
+    <style name="Widget.App.Slider" parent="Widget.MaterialComponents.Slider">
+        <item name="trackColorActive">@color/primary</item>
+        <item name="trackColorInactive">@color/slider_inactive</item>
+        <item name="thumbColor">@color/primary</item>
+        <item name="haloColor">@color/primary</item>
+        <item name="tickColorActive">@color/on_primary</item>
+        <item name="tickColorInactive">@color/primary</item>
+        <item name="labelStyle">@style/Widget.App.Slider.Label</item>
+    </style>
+    <style name="Widget.App.Slider.Label" parent="Widget.MaterialComponents.Tooltip">
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Slider.Label</item>
+    </style>
+</resources>

@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
+import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
@@ -15,8 +16,9 @@ class AppListAdapter(
     inner class AppViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val icon: ImageView = view.findViewById(R.id.appIcon)
         val name: TextView = view.findViewById(R.id.appName)
-        val packageName: TextView = itemView.findViewById(R.id.packageName)
-        val modifiedIcon: ImageView = itemView.findViewById(R.id.modifiedIcon)
+        val packageName: TextView = view.findViewById(R.id.packageName)
+        val currentScale: TextView = view.findViewById(R.id.currentScale)
+        val modifiedContainer: LinearLayout = view.findViewById(R.id.modifiedContainer)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): AppViewHolder {
@@ -30,16 +32,27 @@ class AppListAdapter(
         notifyDataSetChanged()
     }
 
-
     override fun onBindViewHolder(holder: AppViewHolder, position: Int) {
         val app = apps[position]
+        val context = holder.itemView.context
+        
         holder.icon.setImageDrawable(app.icon)
         holder.name.text = app.name
         holder.packageName.text = app.packageName
 
-        // Show gear icon if app's scale is modified
-        val savedScale = ScalePrefs.getScale(holder.itemView.context, app.packageName)
-        holder.modifiedIcon.visibility = if (savedScale != 1.0f) View.VISIBLE else View.GONE
+        // Show current scale and modified indicator
+        val savedScale = ScalePrefs.getScale(context, app.packageName)
+        val isModified = savedScale != 1.0f
+        
+        if (isModified) {
+            val percentage = (savedScale * 100).toInt()
+            holder.currentScale.text = context.getString(R.string.current_scale, percentage)
+            holder.currentScale.visibility = View.VISIBLE
+            holder.modifiedContainer.visibility = View.VISIBLE
+        } else {
+            holder.currentScale.visibility = View.GONE
+            holder.modifiedContainer.visibility = View.GONE
+        }
 
         holder.itemView.setOnClickListener { onClick(app) }
     }

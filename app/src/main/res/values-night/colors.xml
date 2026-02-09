@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Override colors for dark mode -->
     <color name="reset_button_text">#FFFFFF</color>
+    
+    <!-- Badge colors for dark mode -->
+    <color name="badge_modified_bg">#166534</color>
+    
+    <!-- Card colors for dark mode -->
+    <color name="card_background_dark">#1E293B</color>
+    <color name="card_stroke_dark">#334155</color>
+    <color name="card_stroke_light">#334155</color>
+    
+    <!-- Use darker surface for chips in dialogs -->
+    <color name="surface_light">@color/surface_elevated_dark</color>
 </resources>

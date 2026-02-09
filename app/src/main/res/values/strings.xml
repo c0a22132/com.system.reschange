@@ -1,3 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">GameResChange</string>
+    
+    <!-- Main Activity -->
+    <string name="show_only_modified">設定済みのみ表示</string>
+    <string name="reset_all">全てリセット</string>
+    <string name="search_hint">アプリを検索…</string>
+    
+    <!-- Resolution Dialog -->
+    <string name="dialog_title">解像度スケール設定</string>
+    <string name="scale_label">スケール: %d%%</string>
+    <string name="btn_apply">適用</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_reset">リセット</string>
+    
+    <!-- Toast Messages -->
+    <string name="toast_all_reset">すべての解像度設定をリセットしました</string>
+    <string name="toast_reset_to_default">解像度をデフォルト (100%%) に戻しました</string>
+    <string name="toast_resolution_changed">解像度を %d%% に変更しました</string>
+    <string name="toast_executing">実行中: %s</string>
+    <string name="toast_app_stopped">%s を強制停止しました。手動で再起動してください。</string>
+    <string name="toast_root_failed">Root権限の取得に失敗しました: %s</string>
+    
+    <!-- Scale Options -->
+    <string name="scale_30">30%%</string>
+    <string name="scale_40">40%%</string>
+    <string name="scale_50">50%%</string>
+    <string name="scale_60">60%%</string>
+    <string name="scale_70">70%%</string>
+    <string name="scale_80">80%%</string>
+    <string name="scale_90">90%%</string>
+    <string name="scale_100">100%% (デフォルト)</string>
+    
+    <!-- App List -->
+    <string name="modified_indicator">設定済み</string>
+    <string name="current_scale">現在: %d%%</string>
 </resources>
